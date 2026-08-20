@@ -1,0 +1,6 @@
+number = int(input("Enter number: "))
+
+if number < 0:
+    raise ValueError("Number cannot be negative.")
+
+print("Number:", number)

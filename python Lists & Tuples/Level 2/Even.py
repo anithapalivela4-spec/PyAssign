@@ -1,0 +1,6 @@
+Num = [1,2,3,4,5,6,7,8,9,10]
+for Numbers in Num:
+    if Numbers % 2 == 0:
+        print("Even number:", Numbers)
+    else:
+        print("odd numbers:", Numbers)

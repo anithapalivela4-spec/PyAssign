@@ -1,0 +1,17 @@
+class Book:
+    def __init__(self, name):
+        self.name = name
+
+
+class Library:
+    def __init__(self):
+        self.books = [
+            Book("Python"),
+            Book("Java")
+        ]
+
+
+library = Library()
+
+for book in library.books:
+    print(book.name)
